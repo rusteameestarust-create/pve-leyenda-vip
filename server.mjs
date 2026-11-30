@@ -69,6 +69,7 @@ function parseQuery(req) {
 async function stripeCreateCheckout(product, steam) {
   const params = new URLSearchParams();
   params.append('mode', 'payment');
+  params.append('payment_method_types[]', 'card');
   params.append('client_reference_id', steam);
   params.append('metadata[steam]', steam);
   params.append('metadata[product]', product.id);
