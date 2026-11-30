@@ -235,7 +235,13 @@ const server = http.createServer(async (req, res) => {
 
   try {
     if (route === '/health' && req.method === 'GET') {
-      json(res, 200, { ok: true, products: products.length, time: Date.now() });
+      json(res, 200, {
+        ok: true,
+        products: products.length,
+        stripeConfigured: !!STRIPE_KEY,
+        stripePrefix: STRIPE_KEY ? STRIPE_KEY.slice(0, 4) : '',
+        time: Date.now()
+      });
       return;
     }
 
