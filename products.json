@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "vip_basico",
+      "name": "VIP Basico",
+      "price": 499,
+      "currency": "eur",
+      "days": 30,
+      "description": "Kit VIP cada 24h, prefijo VIP y acceso /vipkit."
+    },
+    {
+      "id": "vip_pro",
+      "name": "VIP Pro",
+      "price": 999,
+      "currency": "eur",
+      "days": 30,
+      "description": "Todo lo del VIP Basico + recompensa diaria extra y prioridad en cola."
+    },
+    {
+      "id": "vip_leyenda",
+      "name": "VIP Leyenda",
+      "price": 1999,
+      "currency": "eur",
+      "days": 90,
+      "description": "90 dias de VIP Pro, kit mejorado y nombre dorado en el chat."
+    }
+  ]
+}
